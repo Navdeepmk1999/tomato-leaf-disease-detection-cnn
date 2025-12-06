@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- <meta Http-Equiv="Cache-Control"
+Content="no-cache">
+<meta Http-Equiv="Pragma" Content="no-cache">
+<meta Http-Equiv="Expires" Content="0">
+<meta Http-Equiv="Pragma-directive: no-cache">
+<meta Http-Equiv="Cache-directive: no-cache"> -->
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+<link rel="stylesheet"
+href="{{url_for('static',filename='css/test4.css')}}">
+<style>
+div.container {
+display:inline-block;
+}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>Tomato Disease Prediction</h1>
+<!-- <p>Prediction results</p> -->
+<h2>Prediction Results</h2>
+<!-- <button onclick=href="test3.html">HTML
+Tutorial</button> -->
+<!-- <form method="get" action="test3.html">
+<button type="submit">Display Preprocesssing
+Steps</button>
+</form> -->
+</div>
+<!-- <div class="topnav">
+<a href="#">Link</a>
+<a href="#">Link</a>
+<a href="#">Link</a>
+<a href="#" style="float:right">Link</a>
+</div> -->
+<div class="row">
+<div class="column">
+<div class="card">
+<h2>{{myDictValue.name}}</h2>
+<!-- <h5>Title description, Dec 7, 2017</h5> -->
+<!-- <div class="fakeimg" style="height:200px;">
+<img src="img.jpg" alt="source">
+</div> -->
+<!-- <img
+src="{{url_for('static',filename='images/img.jpg')}}"> -->
+<!-- <img src="{{imageFile}}" alt="photos"> -->
+<div class="row">
+<div class="container">
+<figure>
+<img src="{{url_for('display_image',
+filename=filename)}}" alt="Image" style="width:100%" />
+<figcaption>Uploaded Image</figcaption>
+</figure>
+</div>
+<!-- <div class="container">
+<figure>
+<img src="{{url_for('display_image1', gs=gs)}}"
+alt="Gray Scale Image" style="width:100%" />
+<figcaption>RGB to Gray</figcaption>
+</figure>
+</div>-->
+<div class="container">
+<figure>
+<img src="{{
+url_for('static',filename='pics/grayed.jpg') }}" alt="Gray Scale
+Image" style="width:100%" />
+<figcaption>RGB to Gray</figcaption>
+</figure>
+</div>
+<div class="container">
+<figure>
+<img src="{{
+url_for('static',filename='pics/medianed.jpg') }}" alt="Noise
+Removed Image" style="width:100%">
+<figcaption>Noise Removal</figcaption>
+</figure>
+</div>
+<div class="container">
+<figure>
+<img src="{{
+url_for('static',filename='pics/sharpened.jpg') }}"
+alt="Sharpened Image" style="width:100%">
+<figcaption>Image Sharpening</figcaption>
+</figure>
+</div>
+<div class="container">
+<figure>
+<img src="{{
+url_for('static',filename='pics/thresholded.jpg') }}"
+alt="Thresholding" style="width:100%">
+<figcaption>Thresholding</figcaption>
+</figure>
+</div>
+<div class="container">
+<figure>
+<img src="{{
+url_for('static',filename='pics/edgesfound.jpg') }}" alt="Edge
+Detection" style="width:100%">
+<figcaption>Edge Detection</figcaption>
+</figure>
+</div>
+</div>
+<p>{{myDictValue.content1}}</p>
+<!-- <p>{{myDictValue.content2}}</p> -->
+</div>
+<div class="card">
+<h2>{{myDictValue.content2}}</h2>
+<!-- <h5>Title description, Sep 2, 2017</h5> -->
+<p>{{myDictValue.content3}}</p>
+<h2>{{myDictValue.content4}}</h2>
+<!-- <h5>Title description, Sep 2, 2017</h5> -->
+<p>{{myDictValue.content5}}</p>
+<h2>{{myDictValue.content6}}</h2>
+<!-- <h5>Title description, Sep 2, 2017</h5> -->
+<p>{{myDictValue.content7}}</p>
+<!-- <p>Sunt in culpa qui officia deserunt mollit anim id
+est laborum consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+veniam, quis nostrud exercitation ullamco.</p> -->
+</div>
+</div>
+<!--<div class="rightcolumn">
+<div class="card">
+<h3>{{myDictValue.content8}}</h3>
+<p>{{myDictValue.content9}}</p>
+</div>
+<div class="card">
+<h3>{{myDictValue.content10}}</h3>
+<p>{{myDictValue.content11}}</p>
+</div>
+--> </div>
+</div>
+</body>
+</html>

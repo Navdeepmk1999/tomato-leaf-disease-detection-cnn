@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- <link rel="stylesheet" href="test2.css"> -->
+<link rel="stylesheet"
+href="{{url_for('static',filename='css/test2.css')}}">
+</head>
+<body>
+<div class="header">
+<h1>Tomato Leaf Disease Detection</h1>
+<!-- <h3>Enter an image</h3> -->
+</div>
+<h3 style="text-align: center;">Upload an Image</h3>
+<div class="inputform">
+<!-- <h3>Please enter an image</h3> -->
+<form action="prediction" method="POST"
+enctype="multipart/form-data">
+<div class="leftpart">
+<input type="file" name="img" id="inputimage"
+required>
+</div>
+<div class="rightpart">
+<input type="submit" name="button" id="input
+submit" style="float:right">
+</div>
+<!-- <script>
+function validateForm() {
+var x = document.forms["myForm"]["img"].value;
+if (x == "" || x == null) {
+alert("Name must be filled out");
+return false;
+}
+}
+</script> -->
+</form>
+</div>
+</body>
+</html>
